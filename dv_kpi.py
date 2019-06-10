@@ -2031,4 +2031,4 @@ plt.savefig('yearly_heat_map.png',format='png',dpi=1000)
 # In[ ]:
 
 
-
+# Gauge Meter
