@@ -240,7 +240,6 @@ gauge.paste(dial, mask=dial)  # Paste needle onto gauge
 gauge.save(output_file_name)
 gauge.show()
 
-
 # <img src="new_gauge_meter.png">
 
 # # Real-Time Tracker
