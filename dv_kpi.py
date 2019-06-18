@@ -51,7 +51,7 @@ df
 # 
 # Parameters:	
 # arg : list, tuple or array of objects, or Series
-# 
+# arument: list
 # errors : {‘ignore’, ‘raise’, ‘coerce’}, default ‘raise’
 # 
 # If ‘raise’, then invalid parsing will raise an exception
