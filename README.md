@@ -1,2 +1,3 @@
-# DV-KPI
-This repository consists of complete code of DV KPI's.
+# Saleslytics
+This repository consists of complete code of KPIs, Recommendation Engine, and Sales & Profit Forecasting.
+
